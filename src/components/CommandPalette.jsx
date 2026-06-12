@@ -10,7 +10,6 @@ import {
   FiMail,
   FiSearch,
   FiTerminal,
-  FiTwitter,
   FiUser,
   FiZap,
 } from 'react-icons/fi'
@@ -64,13 +63,6 @@ function buildCommands() {
       keywords: 'linkedin connect',
       icon: FiLinkedin,
       run: () => window.open(socials.linkedin, '_blank'),
-    },
-    {
-      group: 'Actions',
-      label: 'Open Twitter',
-      keywords: 'twitter x social',
-      icon: FiTwitter,
-      run: () => window.open(socials.twitter, '_blank'),
     },
     {
       group: 'Fun',

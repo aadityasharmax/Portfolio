@@ -32,7 +32,7 @@ function runCommand(cmd) {
     case 'contact':
       return [`📧 ${personal.email}`, `📍 ${personal.location}`]
     case 'socials':
-      return [`GitHub:   ${socials.github}`, `LinkedIn: ${socials.linkedin}`, `Twitter:  ${socials.twitter}`]
+      return [`GitHub:   ${socials.github}`, `LinkedIn: ${socials.linkedin}`]
     case 'whoami':
       return ['visitor — but you could be my next collaborator 😉']
     case 'sudo':

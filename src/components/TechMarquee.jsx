@@ -1,32 +1,40 @@
 import {
-  SiCss,
+  SiCplusplus,
+  SiDocker,
   SiExpress,
+  SiFastapi,
   SiGit,
-  SiHtml5,
   SiJavascript,
+  SiLangchain,
   SiMongodb,
   SiNextdotjs,
   SiNodedotjs,
   SiPostgresql,
+  SiPostman,
+  SiPython,
   SiReact,
+  SiRedux,
   SiTailwindcss,
-  SiTypescript,
 } from 'react-icons/si'
 import { skills } from '../data/portfolio'
 
 const iconMap = {
-  SiCss,
+  SiCplusplus,
+  SiDocker,
   SiExpress,
+  SiFastapi,
   SiGit,
-  SiHtml5,
   SiJavascript,
+  SiLangchain,
   SiMongodb,
   SiNextdotjs,
   SiNodedotjs,
   SiPostgresql,
+  SiPostman,
+  SiPython,
   SiReact,
+  SiRedux,
   SiTailwindcss,
-  SiTypescript,
 }
 
 // Infinite horizontal ribbon of tech logos. The list is rendered twice and

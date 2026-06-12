@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { FiGithub, FiLinkedin, FiMail, FiMapPin, FiSend, FiTwitter } from 'react-icons/fi'
+import { FiGithub, FiLinkedin, FiMail, FiMapPin, FiSend } from 'react-icons/fi'
 import Reveal from './Reveal'
 import SectionHeading from './SectionHeading'
 import { fireConfetti } from '../utils/confetti'
@@ -64,7 +64,6 @@ export default function Contact() {
               {[
                 { icon: FiGithub, href: socials.github, label: 'GitHub' },
                 { icon: FiLinkedin, href: socials.linkedin, label: 'LinkedIn' },
-                { icon: FiTwitter, href: socials.twitter, label: 'Twitter' },
               ].map(({ icon: Icon, href, label }) => (
                 <a
                   key={label}

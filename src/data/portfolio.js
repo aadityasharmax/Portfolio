@@ -6,108 +6,101 @@
 export const personal = {
   name: "Aaditya Sharma",
   firstName: "Aaditya",
-  roles: ["Full-Stack Developer", "React Enthusiast", "Problem Solver", "UI/UX Lover"],
+  roles: ["Full-Stack Developer", "GenAI / ML Engineer", "Backend Developer", "Problem Solver"],
   tagline:
-    "I craft fast, beautiful and interactive web experiences — from pixel-perfect interfaces to robust backend systems.",
-  email: "aadityas.hestabit@gmail.com",
-  location: "India",
-  resumeUrl: "#", // link to your resume PDF
+    "I build fast, interactive web experiences and AI-powered systems — from pixel-perfect interfaces to RAG pipelines and robust backend APIs.",
+  email: "aadityasharma00445@gmail.com",
+  location: "Noida, India",
+  resumeUrl: "/Aaditya_Sharma_Resume.pdf",
   about: [
-    "Hi! I'm Aaditya, a developer who loves turning ideas into polished digital products. I enjoy working across the stack — designing clean interfaces on the front and building reliable APIs on the back.",
-    "When I'm not coding, you'll find me exploring new technologies, contributing to side projects, and constantly levelling up my craft.",
+    "Hi! I'm Aaditya, a Software Engineer Trainee at Hestabit Technologies and a Computer Science undergrad at Dr. A.P.J. Abdul Kalam Technical University (Class of 2026). I work across the stack — Node.js, Express and React on the web side, and FastAPI-powered ML and GenAI systems on the AI side.",
+    "I've built end-to-end ML pipelines, enterprise RAG systems (text, image and NL-to-SQL), and full-stack products like an AI medical report summarizer and a plain-English analytics platform. I'm a TCS CodeVita Season 12 rank holder and AWS Academy Cloud Foundations certified.",
   ],
   stats: [
-    { value: "2+", label: "Years of Experience" },
-    { value: "10+", label: "Projects Completed" },
-    { value: "15+", label: "Technologies Used" },
+    { value: "6+", label: "Projects Built" },
+    { value: "20+", label: "Technologies Used" },
+    { value: "2", label: "Companies Worked At" },
   ],
 };
 
 export const socials = {
   github: "https://github.com/aadityasharmax",
-  linkedin: "https://linkedin.com/in/your-username",
-  twitter: "https://twitter.com/your-username",
+  linkedin: "https://linkedin.com/in/aaditya-sharma-z1",
 };
 
 export const skills = [
-  { name: "HTML5", icon: "SiHtml5", color: "#e34f26" },
-  { name: "CSS", icon: "SiCss", color: "#663399" },
+  { name: "Python", icon: "SiPython", color: "#3776ab" },
   { name: "JavaScript", icon: "SiJavascript", color: "#f7df1e" },
-  { name: "TypeScript", icon: "SiTypescript", color: "#3178c6" },
+  { name: "C++", icon: "SiCplusplus", color: "#00599c" },
   { name: "React", icon: "SiReact", color: "#61dafb" },
+  { name: "Redux", icon: "SiRedux", color: "#764abc" },
   { name: "Next.js", icon: "SiNextdotjs", color: "#ffffff" },
-  { name: "Tailwind CSS", icon: "SiTailwindcss", color: "#38bdf8" },
   { name: "Node.js", icon: "SiNodedotjs", color: "#339933" },
   { name: "Express", icon: "SiExpress", color: "#ffffff" },
+  { name: "FastAPI", icon: "SiFastapi", color: "#009688" },
+  { name: "Tailwind CSS", icon: "SiTailwindcss", color: "#38bdf8" },
   { name: "MongoDB", icon: "SiMongodb", color: "#47a248" },
   { name: "PostgreSQL", icon: "SiPostgresql", color: "#4169e1" },
+  { name: "LangChain", icon: "SiLangchain", color: "#ffffff" },
+  { name: "Docker", icon: "SiDocker", color: "#2496ed" },
   { name: "Git", icon: "SiGit", color: "#f05032" },
+  { name: "Postman", icon: "SiPostman", color: "#ff6c37" },
 ];
 
 export const projects = [
   {
-    title: "Project One",
+    title: "MediLens",
     description:
-      "A full-stack web application with authentication, real-time updates and a polished dashboard. Replace this with your real project.",
-    tags: ["React", "Node.js", "MongoDB"],
+      "AI-powered medical report summarizer that extracts clinical entities from uploaded reports and generates patient-friendly summaries using a scispaCy NER pipeline with a Groq-hosted LLM. Hybrid backend: Node.js/Express for auth (Firebase), uploads (Cloudinary) and persistence (PostgreSQL + Prisma), talking to a Python FastAPI microservice for ML inference.",
+    tags: ["Node.js", "Express", "FastAPI", "PostgreSQL", "Prisma", "scispaCy", "Groq"],
     gradient: "from-cyan-500 to-blue-600",
-    emoji: "🚀",
+    emoji: "🩺",
     liveUrl: "#",
-    repoUrl: "#",
+    repoUrl: "https://github.com/aadityasharmax/MediLens",
   },
   {
-    title: "Project Two",
+    title: "DataLens",
     description:
-      "An interactive data visualization tool that turns complex datasets into beautiful, explorable charts. Replace this with your real project.",
-    tags: ["Next.js", "TypeScript", "Tailwind"],
+      "AI analytics platform that lets users query enterprise data warehouses (Snowflake, Databricks, Redshift) in plain English. A LangChain ReAct agent handles intent classification, NL-to-SQL generation with safety checks and retry logic, and Plotly chart generation — backed by a FastAPI server with JWT auth and a React/Vite frontend, with query delivery into Slack.",
+    tags: ["Python", "FastAPI", "LangChain", "React", "Snowflake", "Databricks", "Plotly"],
     gradient: "from-purple-500 to-pink-600",
     emoji: "📊",
     liveUrl: "#",
-    repoUrl: "#",
+    repoUrl: "https://github.com/aadityasharmax",
   },
   {
-    title: "Project Three",
+    title: "Feasty",
     description:
-      "A mobile-first e-commerce experience with cart, payments and order tracking. Replace this with your real project.",
-    tags: ["React", "Express", "Stripe"],
+      "Full-stack food ordering application with menu browsing, order placement and live order status tracking. Designed the MongoDB schema and REST APIs for authentication, order management and menu updates.",
+    tags: ["React", "Redux", "Node.js", "Express", "MongoDB"],
     gradient: "from-emerald-500 to-cyan-600",
-    emoji: "🛒",
+    emoji: "🍔",
     liveUrl: "#",
-    repoUrl: "#",
-  },
-  {
-    title: "Project Four",
-    description:
-      "An AI-powered assistant that helps users automate everyday tasks through natural conversation. Replace this with your real project.",
-    tags: ["Python", "FastAPI", "React"],
-    gradient: "from-orange-500 to-rose-600",
-    emoji: "🤖",
-    liveUrl: "#",
-    repoUrl: "#",
+    repoUrl: "https://github.com/aadityasharmax/Feasty",
   },
 ];
 
 export const experience = [
   {
-    title: "Software Developer",
-    company: "Your Company",
-    period: "2024 — Present",
+    title: "Software Engineer Trainee",
+    company: "Hestabit Technologies · Noida",
+    period: "Feb 2026 — Present",
     description:
-      "Building and shipping features across the stack. Replace this with your real role, responsibilities and achievements.",
+      "Intensive engineering program spanning full-stack development (Node.js, Express, MongoDB, Next.js, Tailwind CSS) and DevOps — Dockerized multi-container deployments with NGINX reverse proxy, load balancing and HTTPS. Built end-to-end ML pipelines and an enterprise GenAI system combining text RAG, image RAG (CLIP, OCR) and NL-to-SQL with hybrid retrieval and reranking.",
   },
   {
-    title: "Frontend Developer Intern",
-    company: "Previous Company",
-    period: "2023 — 2024",
+    title: "Software Development Intern",
+    company: "Remote Resource · Noida",
+    period: "Jul 2025 — Sep 2025",
     description:
-      "Developed responsive UI components and improved page performance. Replace this with your real experience.",
+      "Developed and integrated RESTful APIs for a client reselling platform — user registration, login, password reset, and product listing, update and deletion — with a focus on API security. Improved multi-email communication flows for a better user experience.",
   },
   {
-    title: "B.Tech, Computer Science",
-    company: "Your University",
-    period: "2019 — 2023",
+    title: "B.Tech, Computer Science & Engineering",
+    company: "Dr. A.P.J. Abdul Kalam Technical University",
+    period: "2022 — 2026",
     description:
-      "Graduated with a focus on web technologies and software engineering. Replace with your real education.",
+      "Pursuing a Bachelor of Technology in Computer Science and Engineering. TCS CodeVita Season 12 rank holder · Deloitte Job Simulation · AWS Academy Cloud Foundations.",
   },
 ];
 

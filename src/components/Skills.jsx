@@ -1,16 +1,20 @@
 import {
-  SiCss,
+  SiCplusplus,
+  SiDocker,
   SiExpress,
+  SiFastapi,
   SiGit,
-  SiHtml5,
   SiJavascript,
+  SiLangchain,
   SiMongodb,
   SiNextdotjs,
   SiNodedotjs,
   SiPostgresql,
+  SiPostman,
+  SiPython,
   SiReact,
+  SiRedux,
   SiTailwindcss,
-  SiTypescript,
 } from 'react-icons/si'
 import { useEffect, useRef, useState } from 'react'
 import Reveal from './Reveal'
@@ -21,18 +25,22 @@ import { skills } from '../data/portfolio'
 
 // Add an import above and an entry here when you add a skill in data/portfolio.js
 const iconMap = {
-  SiCss,
+  SiCplusplus,
+  SiDocker,
   SiExpress,
+  SiFastapi,
   SiGit,
-  SiHtml5,
   SiJavascript,
+  SiLangchain,
   SiMongodb,
   SiNextdotjs,
   SiNodedotjs,
   SiPostgresql,
+  SiPostman,
+  SiPython,
   SiReact,
+  SiRedux,
   SiTailwindcss,
-  SiTypescript,
 }
 
 export default function Skills() {

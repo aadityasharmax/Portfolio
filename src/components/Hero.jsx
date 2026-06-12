@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion'
-import { FiArrowDown, FiGithub, FiLinkedin, FiMail, FiTwitter } from 'react-icons/fi'
+import { FiArrowDown, FiGithub, FiLinkedin, FiMail } from 'react-icons/fi'
 import useTypingEffect from '../hooks/useTypingEffect'
 import CodeWindow from './CodeWindow'
 import Magnetic from './Magnetic'
@@ -8,7 +8,6 @@ import { personal, socials } from '../data/portfolio'
 const socialItems = [
   { icon: FiGithub, href: socials.github, label: 'GitHub' },
   { icon: FiLinkedin, href: socials.linkedin, label: 'LinkedIn' },
-  { icon: FiTwitter, href: socials.twitter, label: 'Twitter' },
   { icon: FiMail, href: `mailto:${personal.email}`, label: 'Email' },
 ]
 
